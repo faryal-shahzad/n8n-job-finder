@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35625406/README.md)
-
+[README.md](https://github.com/user-attachments/files/35626196/README.md)
 # AI Job Finder · n8n Automation
 
 **An n8n workflow that pulls remote AI job listings, filters them by where I'm eligible to work, and uses Google Gemini to score each job against my profile.**
@@ -9,7 +8,7 @@
 ![API](https://img.shields.io/badge/Remotive_API-3B3535?style=flat-square)
 ![Status](https://img.shields.io/badge/status-working_prototype-8B3A3A?style=flat-square)
 
-![Job Finder workflow in n8n](./screenshots/workflow.png)
+![Job Finder workflow in n8n](./workflow.png)
 
 ---
 
@@ -43,7 +42,7 @@ The AI correctly rejected roles like *Senior Shopify Developer* (score 1, "speci
 
 | Location filter: 10 kept, 8 discarded | AI scoring output |
 |---|---|
-| ![Filter results](./screenshots/filter-results.png) | ![AI scoring output](./screenshots/ai-scoring-output.png) |
+| ![Filter results](./filter-results.png) | ![AI scoring output](./ai-scoring-output.png) |
 
 ## Demo
 
@@ -75,7 +74,7 @@ After that, all 10 jobs were scored in one run.
 
 ## How to use it
 
-1. In n8n, go to **Workflows → Import from file** and choose `job-finder.workflow.json`.
+1. In n8n, go to **Workflows → Import from file** and choose `Job Finder.json`.
 2. Add your own **Google Gemini API** credential to the *Google Gemini Chat Model* node.
 3. Edit the candidate profile in the *Basic LLM Chain* prompt to match yours.
 4. Click **Execute workflow**.
@@ -96,3 +95,4 @@ Job data from the [Remotive](https://remotive.com) public API. Listings link bac
 ---
 
 Built by **[Faryal Shahzad](https://github.com/faryal-shahzad)** · [LinkedIn](https://www.linkedin.com/in/faryalshahzad)
+
