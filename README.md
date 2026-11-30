@@ -1,4 +1,4 @@
-(https://github.com/user-attachments/files/35626196/README.md)
+
 # AI Job Finder · n8n Automation
 
 **An n8n workflow that pulls remote AI job listings, filters them by where I'm eligible to work, and uses Google Gemini to score each job against my profile.**
